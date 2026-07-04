@@ -93,4 +93,8 @@ var LintCodes = []LintCode{
 	{"SKY-WF-096", "schedule trigger: cron field is required"},
 	{"SKY-WF-097", "schedule trigger: cron expression is invalid (standard 5-field: min hour dom mon dow)"},
 	{"SKY-WF-098", "schedule trigger: timezone is not a valid IANA location"},
+	{"SKY-WF-104", "foreach.items is missing, empty, or neither an array of strings nor a string"},
+	{"SKY-WF-105", "foreach body must be a prompt, command, bash, or script node"},
+	{"SKY-WF-106", "foreach.max_concurrency is out of range"},
+	{"SKY-WF-107", "chain_from may not reference or be set on a foreach node"},
 }
