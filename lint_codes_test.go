@@ -3,7 +3,7 @@ package skyerr_test
 import (
 	"testing"
 
-	"github.com/skylence-be/skyerr"
+	"github.com/skyway-harness-builder/skyerr"
 )
 
 func TestLintCodesCoverAllWFCodes(t *testing.T) {

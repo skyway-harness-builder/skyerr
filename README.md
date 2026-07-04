@@ -29,7 +29,7 @@ SKY-{DOMAIN}-{NUMBER}
 ## Usage
 
 ```go
-import "github.com/skylence-be/skyerr"
+import "github.com/skyway-harness-builder/skyerr"
 
 return skyerr.New(skyerr.ErrConfigMissing, "model not set")
 return skyerr.Wrap(skyerr.ErrNotifSendTransport, "sendgrid", err)
