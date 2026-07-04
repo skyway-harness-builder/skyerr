@@ -129,6 +129,10 @@ const (
 	ErrScheduleCronRequired      Code = "SKY-WF-096" // schedule trigger: cron field is required
 	ErrScheduleCronInvalid       Code = "SKY-WF-097" // schedule trigger: cron expression is invalid
 	ErrScheduleTimezoneInvalid   Code = "SKY-WF-098" // schedule trigger: timezone is not a valid IANA location
+	ErrForeachItemsInvalid       Code = "SKY-WF-104" // foreach.items is missing, empty, or neither an array of strings nor a string
+	ErrForeachBodyInvalid        Code = "SKY-WF-105" // foreach body must be a prompt, command, bash, or script node
+	ErrForeachConcurrencyInvalid Code = "SKY-WF-106" // foreach.max_concurrency is out of range
+	ErrForeachChainInvalid       Code = "SKY-WF-107" // chain_from may not reference or be set on a foreach node
 )
 
 // ── Runner errors (SKY-RUN-*) ──
