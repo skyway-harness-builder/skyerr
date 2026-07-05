@@ -169,6 +169,10 @@ const (
 	ErrMonthlyBudgetExceeded Code = "SKY-RUN-092" // monthly spend cap reached; run refused
 	ErrRunNotInFlight        Code = "SKY-RUN-093" // pause attempted on a run that is not in flight
 	ErrRunNotPaused          Code = "SKY-RUN-094" // resume-paused attempted on a run that is not paused
+	ErrTierRunCapExceeded    Code = "SKY-RUN-095" // free-tier monthly root-run cap reached; run refused
+	ErrTierTriggerRestricted Code = "SKY-RUN-096" // webhook/schedule triggers require a paid tier
+	ErrTierNestingExceeded   Code = "SKY-RUN-097" // free-tier nesting guard: run depth or descendant count exceeded
+	ErrTierCodebaseCap       Code = "SKY-RUN-098" // free-tier codebase registration cap reached
 )
 
 // ── Webhook errors (SKY-WH-*) ──
