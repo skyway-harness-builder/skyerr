@@ -215,6 +215,9 @@ const (
 	ErrClaudeRateLimit     Code = "SKY-CL-008" // Claude API rate limited
 	ErrClaudeOverloaded    Code = "SKY-CL-009" // Claude API overloaded
 	ErrClaudeContextLimit  Code = "SKY-CL-010" // Context window exceeded
+	// Credential routing (skyway ADR-0009, Claude accounts)
+	ErrClaudeNoCredential    Code = "SKY-CL-011" // No usable credential in the Claude account
+	ErrClaudeCreditExhausted Code = "SKY-CL-012" // Credit exhausted and no other eligible credential in the account
 )
 
 // ── Config errors (SKY-CFG-*) ──

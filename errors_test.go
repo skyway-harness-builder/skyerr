@@ -79,6 +79,7 @@ func allCodes() []Code {
 		ErrClaudeNotFound, ErrClaudeStartFailed, ErrClaudeStreamParse,
 		ErrClaudeExitError, ErrClaudeBudgetExhaust, ErrClaudeTimeout,
 		ErrClaudeAuthFailed, ErrClaudeRateLimit, ErrClaudeOverloaded, ErrClaudeContextLimit,
+		ErrClaudeNoCredential, ErrClaudeCreditExhausted,
 		// Config
 		ErrConfigLoad, ErrConfigParse, ErrConfigMissing,
 		ErrConfigInvalid, ErrConfigPermission,
@@ -123,7 +124,7 @@ func TestAllCodes_Unique(t *testing.T) {
 
 func TestAllCodes_Count(t *testing.T) {
 	codes := allCodes()
-	if len(codes) != 112 {
-		t.Errorf("expected 112 error codes, got %d", len(codes))
+	if len(codes) != 114 {
+		t.Errorf("expected 114 error codes, got %d", len(codes))
 	}
 }
