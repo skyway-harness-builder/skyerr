@@ -29,7 +29,7 @@ permissions:
 
 jobs:
   merge:
-    runs-on: [self-hosted, macOS, ARM64]
+    runs-on: [self-hosted, macOS, ARM64, light-mini]
     timeout-minutes: 5
     if: >
       github.event.workflow_run.conclusion == 'success' &&
